@@ -1,0 +1,167 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Segoe UI, Arial, sans-serif;
+    background: linear-gradient(135deg, #eef2ff, #fdf2f8);
+    color: #1f2937;
+}
+
+header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 16px 32px;
+    background: linear-gradient(90deg, #4f46e5, #9333ea);
+    color: #fff;
+}
+
+h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+#menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+#menu a {
+    padding: 8px 18px;
+    border-radius: 20px;
+    color: #fff;
+    text-decoration: none;
+}
+
+#menu a:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+#menu a.active {
+    background: #fff;
+    color: #4f46e5;
+    font-weight: bold;
+}
+
+.content {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 24px 16px;
+}
+
+h2 {
+    color: #4f46e5;
+}
+
+.card {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 16px;
+    margin-bottom: 20px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(79, 70, 229, 0.12);
+}
+
+input,
+select {
+    padding: 9px 12px;
+    border: 1px solid #c7d2fe;
+    border-radius: 8px;
+    font: inherit;
+    background: #fff;
+}
+
+.card input,
+.card select {
+    flex: 1;
+    min-width: 140px;
+}
+
+input:focus,
+select:focus {
+    outline: 2px solid #818cf8;
+}
+
+button {
+    padding: 9px 16px;
+    border: 0;
+    border-radius: 8px;
+    background: #4f46e5;
+    color: #fff;
+    font: inherit;
+    cursor: pointer;
+}
+
+button:hover {
+    filter: brightness(1.15);
+}
+
+button.danger {
+    background: #e11d48;
+}
+
+button.light {
+    background: #e0e7ff;
+    color: #3730a3;
+}
+
+table {
+    display: block;
+    overflow-x: auto;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(79, 70, 229, 0.12);
+}
+
+thead,
+tbody {
+    display: table;
+    width: 100%;
+    min-width: 600px;
+    table-layout: fixed;
+}
+
+th {
+    padding: 12px;
+    background: #e0e7ff;
+    text-align: left;
+}
+
+td {
+    padding: 8px 12px;
+    border-top: 1px solid #eef2ff;
+}
+
+td input,
+td select {
+    width: 100%;
+}
+
+.actions {
+    white-space: nowrap;
+}
+
+.msg,
+.error {
+    padding: 10px 16px;
+    border-radius: 8px;
+}
+
+.msg {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.error {
+    background: #ffe4e6;
+    color: #9f1239;
+}
